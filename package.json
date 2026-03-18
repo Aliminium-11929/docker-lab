@@ -1,0 +1,13 @@
+{
+  "name": "movie-watchlist",
+  "version": "1.0.0",
+  "description": "Movie watchlist REST API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mysql2": "^3.6.0"
+  }
+}
