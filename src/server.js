@@ -23,6 +23,7 @@ app.get("/api/health", async (req, res) => {
     await pool.query("SELECT 1");
     res.json({
       status: "ok",
+      version: "v2",
       container: os.hostname(),
       timestamp: new Date().toISOString(),
     });
