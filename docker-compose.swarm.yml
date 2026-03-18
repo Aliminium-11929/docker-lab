@@ -8,7 +8,7 @@ services:
     environment:
       DB_HOST: db
       DB_USER: root
-      DB_PASS: MyS3cur3P@ss
+      DB_PASS: MoviePass123
       DB_NAME: movie_watchlist
     deploy:
       replicas: 3
@@ -21,7 +21,7 @@ services:
   db:
     image: mysql:8
     environment:
-      MYSQL_ROOT_PASSWORD: MyS3cur3P@ss
+      MYSQL_ROOT_PASSWORD: MoviePass123
       MYSQL_DATABASE: movie_watchlist
     volumes:
       - db_data:/var/lib/mysql
